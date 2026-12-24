@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thinking language",
+    "description": "Switch the model's internal reasoning language from the composer: Auto (default), Chinese, or English. It only guides hidden reasoning, leaves the answer language unchanged, and adds no model calls or request parameters."
+  }
+}
