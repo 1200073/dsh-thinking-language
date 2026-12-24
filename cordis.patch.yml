@@ -1,0 +1,6 @@
+# Thinking-language bundle: a composer control plus its live prompt section.
+- insert:
+    - id: thinking-language
+      name: '@local/dsh-thinking-language'
+      config:
+        mode: free
