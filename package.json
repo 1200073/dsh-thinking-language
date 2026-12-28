@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-thinking-language",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Choose the model's internal reasoning language from the composer: free (default), Simplified Chinese, or English.",
   "license": "MIT",
   "author": "1200073",
@@ -43,7 +43,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "check": "node --check index.js && node --check client.js"
+    "check": "node --check index.js && node --check client.js && node --check test/anchor.test.mjs",
+    "test": "node --test test/anchor.test.mjs"
   },
   "engines": {
     "dsh": "^0.3.0-rc.4"
